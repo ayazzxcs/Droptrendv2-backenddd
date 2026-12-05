@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-05T15:11:30.492Z",
+  "updatedAt": "2026-12-05T23:48:53.983Z",
   "source": "SerpApi Google Trends",
   "geo": "US",
   "dateRange": "today 1-m",
-  "count": 10,
+  "count": 9,
   "signals": [
     {
       "keyword": "Rechargeable Bicycle Tail Light Spider",
@@ -16,51 +16,11 @@
       "timelinePoints": 31
     },
     {
-      "keyword": "Fleece-lined Extra-thick Men Work Jacket",
+      "keyword": "Elevated Cat Bed Plush Mat",
       "googleTrendScore": 91,
       "growthPercent": 200,
       "firstAvg": 0,
       "lastAvg": 100,
-      "latestValue": 0,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Retro Western Style Faux Fur",
-      "googleTrendScore": 91,
-      "growthPercent": 200,
-      "firstAvg": 0,
-      "lastAvg": 100,
-      "latestValue": 0,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "American-style Vintage Distressed Jeans Men",
-      "googleTrendScore": 91,
-      "growthPercent": 200,
-      "firstAvg": 0,
-      "lastAvg": 100,
-      "latestValue": 0,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Button-up Stand-collar Pure-color Shirt Made",
-      "googleTrendScore": 91,
-      "growthPercent": 200,
-      "firstAvg": 0,
-      "lastAvg": 100,
-      "latestValue": 0,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Women Casual Jeans Wide Leg",
-      "googleTrendScore": 87,
-      "growthPercent": 151,
-      "firstAvg": 0,
-      "lastAvg": 75,
       "latestValue": 0,
       "maxValue": 100,
       "timelinePoints": 31
@@ -68,25 +28,35 @@
     {
       "keyword": "Faux Fur Jacket Coat Women",
       "googleTrendScore": 84,
-      "growthPercent": 133,
+      "growthPercent": 132,
       "firstAvg": 0,
       "lastAvg": 66,
-      "latestValue": 50,
+      "latestValue": 52,
       "maxValue": 100,
       "timelinePoints": 31
     },
     {
       "keyword": "Faux Fur Fluffy Coat",
       "googleTrendScore": 83,
-      "growthPercent": 123,
+      "growthPercent": 125,
       "firstAvg": 0,
-      "lastAvg": 61,
-      "latestValue": 0,
+      "lastAvg": 62,
+      "latestValue": 49,
       "maxValue": 100,
       "timelinePoints": 31
     },
     {
-      "keyword": "Women Crocodile-pattern Genuine Leather Handbag",
+      "keyword": "Women Casual Jeans Wide Leg",
+      "googleTrendScore": 17,
+      "growthPercent": -94,
+      "firstAvg": 100,
+      "lastAvg": 6,
+      "latestValue": 9,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Women Three-dimensional Down-filled Coat Horizontal",
       "googleTrendScore": 15,
       "growthPercent": -100,
       "firstAvg": 100,
@@ -96,7 +66,27 @@
       "timelinePoints": 31
     },
     {
-      "keyword": "European American Style Double-Breasted Wool",
+      "keyword": "Extendable Storage Dining Table 119-159",
+      "googleTrendScore": 15,
+      "growthPercent": -100,
+      "firstAvg": 100,
+      "lastAvg": 0,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Cute Bug Stomp Floor Projector",
+      "googleTrendScore": 15,
+      "growthPercent": -100,
+      "firstAvg": 100,
+      "lastAvg": 0,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Men Half-Zip Stand-Up Collar Sweater",
       "googleTrendScore": 15,
       "growthPercent": -100,
       "firstAvg": 100,
