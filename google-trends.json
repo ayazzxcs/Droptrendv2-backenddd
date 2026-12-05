@@ -1,8 +1,109 @@
 {
-  "updatedAt": "2026-12-05T00:35:46.190Z",
+  "updatedAt": "2026-12-05T15:11:30.492Z",
   "source": "SerpApi Google Trends",
   "geo": "US",
   "dateRange": "today 1-m",
-  "count": 0,
-  "signals": []
+  "count": 10,
+  "signals": [
+    {
+      "keyword": "Rechargeable Bicycle Tail Light Spider",
+      "googleTrendScore": 91,
+      "growthPercent": 200,
+      "firstAvg": 0,
+      "lastAvg": 100,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Fleece-lined Extra-thick Men Work Jacket",
+      "googleTrendScore": 91,
+      "growthPercent": 200,
+      "firstAvg": 0,
+      "lastAvg": 100,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Retro Western Style Faux Fur",
+      "googleTrendScore": 91,
+      "growthPercent": 200,
+      "firstAvg": 0,
+      "lastAvg": 100,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "American-style Vintage Distressed Jeans Men",
+      "googleTrendScore": 91,
+      "growthPercent": 200,
+      "firstAvg": 0,
+      "lastAvg": 100,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Button-up Stand-collar Pure-color Shirt Made",
+      "googleTrendScore": 91,
+      "growthPercent": 200,
+      "firstAvg": 0,
+      "lastAvg": 100,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Women Casual Jeans Wide Leg",
+      "googleTrendScore": 87,
+      "growthPercent": 151,
+      "firstAvg": 0,
+      "lastAvg": 75,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Faux Fur Jacket Coat Women",
+      "googleTrendScore": 84,
+      "growthPercent": 133,
+      "firstAvg": 0,
+      "lastAvg": 66,
+      "latestValue": 50,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Faux Fur Fluffy Coat",
+      "googleTrendScore": 83,
+      "growthPercent": 123,
+      "firstAvg": 0,
+      "lastAvg": 61,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Women Crocodile-pattern Genuine Leather Handbag",
+      "googleTrendScore": 15,
+      "growthPercent": -100,
+      "firstAvg": 100,
+      "lastAvg": 0,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "European American Style Double-Breasted Wool",
+      "googleTrendScore": 15,
+      "growthPercent": -100,
+      "firstAvg": 100,
+      "lastAvg": 0,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    }
+  ]
 }
