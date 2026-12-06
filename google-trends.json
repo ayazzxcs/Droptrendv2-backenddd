@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T23:48:53.983Z",
+  "updatedAt": "2026-12-06T05:39:36.133Z",
   "source": "SerpApi Google Trends",
   "geo": "US",
   "dateRange": "today 1-m",
-  "count": 9,
+  "count": 8,
   "signals": [
     {
-      "keyword": "Rechargeable Bicycle Tail Light Spider",
+      "keyword": "Women Three-dimensional Down-filled Coat Horizontal",
       "googleTrendScore": 91,
       "growthPercent": 200,
       "firstAvg": 0,
@@ -16,47 +16,37 @@
       "timelinePoints": 31
     },
     {
-      "keyword": "Elevated Cat Bed Plush Mat",
-      "googleTrendScore": 91,
-      "growthPercent": 200,
+      "keyword": "Women Casual Jeans Wide Leg",
+      "googleTrendScore": 87,
+      "growthPercent": 148,
       "firstAvg": 0,
-      "lastAvg": 100,
+      "lastAvg": 74,
       "latestValue": 0,
       "maxValue": 100,
       "timelinePoints": 31
     },
     {
       "keyword": "Faux Fur Jacket Coat Women",
-      "googleTrendScore": 84,
-      "growthPercent": 132,
+      "googleTrendScore": 86,
+      "growthPercent": 140,
       "firstAvg": 0,
-      "lastAvg": 66,
-      "latestValue": 52,
+      "lastAvg": 70,
+      "latestValue": 65,
       "maxValue": 100,
       "timelinePoints": 31
     },
     {
       "keyword": "Faux Fur Fluffy Coat",
-      "googleTrendScore": 83,
-      "growthPercent": 125,
+      "googleTrendScore": 82,
+      "growthPercent": 121,
       "firstAvg": 0,
-      "lastAvg": 62,
-      "latestValue": 49,
+      "lastAvg": 60,
+      "latestValue": 0,
       "maxValue": 100,
       "timelinePoints": 31
     },
     {
-      "keyword": "Women Casual Jeans Wide Leg",
-      "googleTrendScore": 17,
-      "growthPercent": -94,
-      "firstAvg": 100,
-      "lastAvg": 6,
-      "latestValue": 9,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Women Three-dimensional Down-filled Coat Horizontal",
+      "keyword": "Seedshub Pet Hair Removing Deodorizing",
       "googleTrendScore": 15,
       "growthPercent": -100,
       "firstAvg": 100,
@@ -66,7 +56,7 @@
       "timelinePoints": 31
     },
     {
-      "keyword": "Extendable Storage Dining Table 119-159",
+      "keyword": "Pond Bug Projector Toy Educational",
       "googleTrendScore": 15,
       "growthPercent": -100,
       "firstAvg": 100,
@@ -76,21 +66,21 @@
       "timelinePoints": 31
     },
     {
-      "keyword": "Cute Bug Stomp Floor Projector",
-      "googleTrendScore": 15,
-      "growthPercent": -100,
+      "keyword": "Exercise Bike Gym Bicycle Cycling",
+      "googleTrendScore": 9,
+      "growthPercent": -92,
       "firstAvg": 100,
-      "lastAvg": 0,
+      "lastAvg": 8,
       "latestValue": 0,
       "maxValue": 100,
       "timelinePoints": 31
     },
     {
-      "keyword": "Men Half-Zip Stand-Up Collar Sweater",
-      "googleTrendScore": 15,
-      "growthPercent": -100,
+      "keyword": "Men Winter Hooded Down Jacket",
+      "googleTrendScore": 8,
+      "growthPercent": -93,
       "firstAvg": 100,
-      "lastAvg": 0,
+      "lastAvg": 7,
       "latestValue": 0,
       "maxValue": 100,
       "timelinePoints": 31
