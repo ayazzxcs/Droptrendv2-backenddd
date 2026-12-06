@@ -1,12 +1,62 @@
 {
-  "updatedAt": "2026-12-06T05:39:36.133Z",
+  "updatedAt": "2026-12-06T15:12:40.208Z",
   "source": "SerpApi Google Trends",
   "geo": "US",
   "dateRange": "today 1-m",
   "count": 8,
   "signals": [
     {
-      "keyword": "Women Three-dimensional Down-filled Coat Horizontal",
+      "keyword": "European American Style Double-Breasted Wool",
+      "googleTrendScore": 99,
+      "growthPercent": 166,
+      "firstAvg": 0,
+      "lastAvg": 83,
+      "latestValue": 100,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Men Winter Hooded Down Jacket",
+      "googleTrendScore": 96,
+      "growthPercent": 150,
+      "firstAvg": 0,
+      "lastAvg": 75,
+      "latestValue": 100,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Faux Fur Fluffy Coat",
+      "googleTrendScore": 92,
+      "growthPercent": 125,
+      "firstAvg": 0,
+      "lastAvg": 62,
+      "latestValue": 70,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Fleece-lined Extra-thick Men Work Jacket",
+      "googleTrendScore": 91,
+      "growthPercent": 200,
+      "firstAvg": 0,
+      "lastAvg": 100,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "Dining Table 140 RGB LED",
+      "googleTrendScore": 91,
+      "growthPercent": 200,
+      "firstAvg": 0,
+      "lastAvg": 100,
+      "latestValue": 0,
+      "maxValue": 100,
+      "timelinePoints": 31
+    },
+    {
+      "keyword": "European American-style Womens Fashion Sexy",
       "googleTrendScore": 91,
       "growthPercent": 200,
       "firstAvg": 0,
@@ -27,61 +77,11 @@
     },
     {
       "keyword": "Faux Fur Jacket Coat Women",
-      "googleTrendScore": 86,
-      "growthPercent": 140,
+      "googleTrendScore": 85,
+      "growthPercent": 137,
       "firstAvg": 0,
-      "lastAvg": 70,
-      "latestValue": 65,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Faux Fur Fluffy Coat",
-      "googleTrendScore": 82,
-      "growthPercent": 121,
-      "firstAvg": 0,
-      "lastAvg": 60,
-      "latestValue": 0,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Seedshub Pet Hair Removing Deodorizing",
-      "googleTrendScore": 15,
-      "growthPercent": -100,
-      "firstAvg": 100,
-      "lastAvg": 0,
-      "latestValue": 0,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Pond Bug Projector Toy Educational",
-      "googleTrendScore": 15,
-      "growthPercent": -100,
-      "firstAvg": 100,
-      "lastAvg": 0,
-      "latestValue": 0,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Exercise Bike Gym Bicycle Cycling",
-      "googleTrendScore": 9,
-      "growthPercent": -92,
-      "firstAvg": 100,
-      "lastAvg": 8,
-      "latestValue": 0,
-      "maxValue": 100,
-      "timelinePoints": 31
-    },
-    {
-      "keyword": "Men Winter Hooded Down Jacket",
-      "googleTrendScore": 8,
-      "growthPercent": -93,
-      "firstAvg": 100,
-      "lastAvg": 7,
-      "latestValue": 0,
+      "lastAvg": 69,
+      "latestValue": 64,
       "maxValue": 100,
       "timelinePoints": 31
     }
