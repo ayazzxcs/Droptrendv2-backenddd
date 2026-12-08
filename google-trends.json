@@ -1,19 +1,8 @@
 {
-  "updatedAt": "2026-12-07T18:43:25.723Z",
+  "updatedAt": "2026-12-08T09:39:59.104Z",
   "source": "SerpApi Google Trends",
   "geo": "US",
   "dateRange": "today 1-m",
-  "count": 1,
-  "signals": [
-    {
-      "keyword": "Faux Fur Jacket Coat Women",
-      "googleTrendScore": 87,
-      "growthPercent": 148,
-      "firstAvg": 0,
-      "lastAvg": 74,
-      "latestValue": 65,
-      "maxValue": 100,
-      "timelinePoints": 31
-    }
-  ]
+  "count": 0,
+  "signals": []
 }
