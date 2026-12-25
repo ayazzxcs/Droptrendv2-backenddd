@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:27:51.639Z",
+  "updatedAt": "2026-12-25T04:27:44.148Z",
   "count": 6012,
   "maxPages": 30,
   "pageSize": 200,
@@ -8,7 +8,7 @@
   "normalCount": 6000,
   "trendingCount": 12,
   "note": "CJ trending endpoint can return a small number of products; full product list is used for scale and trending products are boosted when available.",
-  "trendEnhancedAt": "2026-12-24T22:27:54.737Z",
+  "trendEnhancedAt": "2026-12-25T04:27:48.500Z",
   "trendModel": "DropTrend v2: 40% Google Trends + 40% Amazon/Rainforest + 20% CJ supplier score",
   "sources": {
     "cj": "CJdropshipping API",
